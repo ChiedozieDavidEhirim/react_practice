@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+button{
+    width: 1200px;
+    height: 800px;
+}
+
+.button-text{
+    font-size: 100px;
+    border-radius: 16px;
+    background-color: pink;
+}
+
+.form-fields{
+    width: 80%;
+    height: 40px;
+}
